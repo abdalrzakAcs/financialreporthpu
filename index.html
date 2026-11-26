@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تقرير قاينل العملي</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background: linear-gradient(135deg, #fff5eb 0%, #ffe4cc 100%);
+    color: #333;
+    padding: 12px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+
+  .header {
+    background: linear-gradient(135deg, #ff7a00 0%, #ff9933 100%);
+    color: white;
+    padding: 18px 14px;
+    border-radius: 14px;
+    text-align: center;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 12px rgba(255, 122, 0, 0.3);
+  }
+
+  .header h1 {
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+  }
+
+  .header p {
+    font-size: 0.85rem;
+    opacity: 0.95;
+  }
+
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    border-right: 4px solid #ff7a00;
+  }
+
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ff7a00;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 2px dashed #ffd9b3;
+  }
+
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 6px 0;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .row:not(:last-child) {
+    border-bottom: 1px solid #f5f5f5;
+  }
+
+  .label {
+    font-weight: 600;
+    color: #555;
+    font-size: 0.9rem;
+    min-width: 130px;
+  }
+
+  .value {
+    color: #222;
+    font-size: 0.9rem;
+    text-align: left;
+    flex: 1;
+  }
+
+  .value.success { color: #28a745; font-weight: bold; }
+  .value.danger { color: #dc3545; }
+  .value.muted { color: #999; font-style: italic; }
+
+  .sub-publish {
+    background: #fff8f0;
+    padding: 8px;
+    border-radius: 8px;
+    margin-top: 6px;
+    font-size: 0.85rem;
+  }
+
+  .notes {
+    background: #fff3e0;
+    border-radius: 12px;
+    padding: 14px;
+    margin-top: 16px;
+    border-right: 4px solid #ff7a00;
+  }
+
+  .notes-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ff7a00;
+    margin-bottom: 10px;
+    text-align: center;
+    padding-bottom: 8px;
+    border-bottom: 2px dashed #ffd9b3;
+  }
+
+  .note-item {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    font-size: 0.88rem;
+    border-right: 3px solid #ff9933;
+  }
+
+  .footer {
+    text-align: center;
+    padding: 16px;
+    color: #888;
+    font-size: 0.8rem;
+    margin-top: 16px;
+  }
+
+  /* تحسينات للشاشات الصغيرة */
+  @media (max-width: 380px) {
+    .header h1 { font-size: 1.2rem; }
+    .card-title { font-size: 1rem; }
+    .label, .value { font-size: 0.85rem; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>📊 تقرير قاينل العملي</h1>
+    <p>تحليل أداء الحملات الإعلانية</p>
+  </div>
+
+  <!-- حيوية 1 -->
+  <div class="card">
+    <div class="card-title">📚 حيوية 1</div>
+    <div class="row">
+      <span class="label">💰 اللي تكلفتو الشركة:</span>
+      <span class="value">100 ألف</span>
+    </div>
+    <div class="row">
+      <span class="label">📅 موعد اللي نشرنا فيه:</span>
+      <span class="value">22/4 على غروب حيوية 1 عملي</span>
+    </div>
+    <div class="row">
+      <span class="label">👍 التفاعل:</span>
+      <span class="value danger">ولا لايك</span>
+    </div>
+    <div class="row">
+      <span class="label">💵 المردود المالي:</span>
+      <span class="value danger">لا شيء</span>
+    </div>
+  </div>
+
+  <!-- فيزيو 2 -->
+  <div class="card">
+    <div class="card-title">📚 فيزيو 2</div>
+    <div class="row">
+      <span class="label">💰 اللي تكلفتو الشركة:</span>
+      <span class="value">100 ألف</span>
+    </div>
+    <div class="row">
+      <span class="label">📅 موعد اللي نشرنا فيه:</span>
+      <span class="value">22/4 على غروب فيزيو 2</span>
+    </div>
+    <div class="row">
+      <span class="label">👍 التفاعل:</span>
+      <span class="value">2 لايك</span>
+    </div>
+    <div class="row">
+      <span class="label">💵 المردود المالي:</span>
+      <span class="value danger">لا شيء</span>
+    </div>
+  </div>
+
+  <!-- صيدلانيات 2 -->
+  <div class="card">
+    <div class="card-title">📚 صيدلانيات 2</div>
+    <div class="row">
+      <span class="label">💰 اللي تكلفتو الشركة:</span>
+      <span class="value">300 ألف</span>
+    </div>
+    <div class="row">
+      <span class="label">📅 موعد اللي نشرنا فيه:</span>
+      <span class="value">23/4 على غروب صيدلانيات</span>
+    </div>
+    <div class="row">
+      <span class="label">👍 التفاعل:</span>
+      <span class="value danger">ولا لايك</span>
+    </div>
+    <div class="row">
+      <span class="label">💵 المردود المالي:</span>
+      <span class="value success">20 ألف</span>
+    </div>
+  </div>
+
+  <!-- أدوية 2 صيدلة -->
+  <div class="card">
+    <div class="card-title">📚 أدوية 2 صيدلة</div>
+    <div class="row">
+      <span class="label">💰 اللي تكلفتو الشركة:</span>
+      <span class="value">150 ألف</span>
+    </div>
+    <div class="row">
+      <span class="label">📅 موعد اللي نشرنا فيه:</span>
+      <span class="value muted">ما عنا غروبها</span>
+    </div>
+    <div class="row">
+      <span class="label">💵 المردود المالي:</span>
+      <span class="value danger">ولا شيء</span>
+    </div>
+  </div>
+
+  <!-- كيمياء صيدلية 1 -->
+  <div class="card">
+    <div class="card-title">📚 كيمياء صيدلية 1</div>
+    <div class="row">
+      <span class="label">💰 اللي تكلفتو الشركة:</span>
+      <span class="value">150 ألف</span>
+    </div>
+    <div class="row">
+      <span class="label">📅 موعد اللي نشرنا فيه:</span>
+      <span class="value">22/4 على غروب كيمياء صيدلية 1</span>
+    </div>
+    <div class="row">
+      <span class="label">👍 التفاعل:</span>
+      <span class="value danger">ولا لايك</span>
+    </div>
+    <div class="row">
+      <span class="label">💵 المردود المالي:</span>
+      <span class="value danger">ولا شيء</span>
+    </div>
+  </div>
+
+  <!-- جنين -->
+  <div class="card">
+    <div class="card-title">📚 جنين</div>
+    <div class="row">
+      <span class="label">💰 اللي تكلفتو الشركة:</span>
+      <span class="value">75 ألف</span>
+    </div>
+    <div class="row">
+      <span class="label">📅 موعد اللي نشرنا فيه:</span>
+      <span class="value">22/4 على غروب جنين</span>
+    </div>
+    <div class="row">
+      <span class="label">👍 التفاعل:</span>
+      <span class="value">4 لايك</span>
+    </div>
+    <div class="row">
+      <span class="label">💵 المردود المالي:</span>
+      <span class="value danger">ولا شيء</span>
+    </div>
+  </div>
+
+  <!-- تشريح 4 -->
+  <div class="card">
+    <div class="card-title">📚 تشريح 4</div>
+    <div class="row">
+      <span class="label">💰 اللي تكلفتو الشركة:</span>
+      <span class="value">200 ألف</span>
+    </div>
+    <div class="row">
+      <span class="label">📅 موعد اللي نشرنا فيه:</span>
+      <span class="value muted">ما نشرنا، ما كنا بالغروب</span>
+    </div>
+    <div class="row">
+      <span class="label">💵 المردود المالي:</span>
+      <span class="value danger">ولا شيء</span>
+    </div>
+  </div>
+
+  <!-- الملاحظات -->
+  <div class="notes">
+    <div class="notes-title">📝 ملاحظات</div>
+
+    <div class="note-item">
+      📨 أرسلنا رسائل إلى <strong>65 غروب بشري</strong> في كل المواد، طالبين مقرر العملي ولوين داخل، فأجابنا <strong>6 مواد فقط</strong>.
+    </div>
+
+    <div class="note-item">
+      📊 نشرنا استبيان التوظيف في جميع الغروبات لجميع كليات الجامعة، فحصلنا على <strong>22 استبيان فقط</strong>.
+    </div>
+
+    <div class="note-item">
+      👥 أوائل البشري لم يستجيب منهم سوى <strong>واحد</strong>، وأجّل الشغل للنظري لأنو خبّرنا إنو صار عندو ظرف وما بيلحق عالعملي.
+    </div>
+  </div>
+
+  <div class="footer">
+    📅 تاريخ التقرير: 25/4/2026
+  </div>
+
+</body>
+</html>
